@@ -1,12 +1,12 @@
 {
  "index": "NIFTY MIDCAP 150",
- "generated_at": "2026-12-02T17:44:51+00:00",
+ "generated_at": "2026-12-03T21:44:21+00:00",
  "total": 150,
  "no_data": 0,
  "count": 14,
  "rows": [
   {
-   "Date": "02-12-2026",
+   "Date": "03-12-2026",
    "Ticker": "SHREECEM.NS",
    "Stock": "SHREECEM",
    "CMP": 25040.0,
@@ -20,7 +20,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "02-12-2026",
+   "Date": "03-12-2026",
    "Ticker": "JKCEMENT.NS",
    "Stock": "JKCEMENT",
    "CMP": 5449.0,
@@ -34,7 +34,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "02-12-2026",
+   "Date": "03-12-2026",
    "Ticker": "IREDA.NS",
    "Stock": "IREDA",
    "CMP": 123.34,
@@ -48,7 +48,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "02-12-2026",
+   "Date": "03-12-2026",
    "Ticker": "BALKRISIND.NS",
    "Stock": "BALKRISIND",
    "CMP": 2327.8,
@@ -62,7 +62,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "02-12-2026",
+   "Date": "03-12-2026",
    "Ticker": "GODREJPROP.NS",
    "Stock": "GODREJPROP",
    "CMP": 1878.7,
@@ -76,7 +76,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "02-12-2026",
+   "Date": "03-12-2026",
    "Ticker": "BLUESTARCO.NS",
    "Stock": "BLUESTARCO",
    "CMP": 1737.0,
@@ -90,7 +90,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "02-12-2026",
+   "Date": "03-12-2026",
    "Ticker": "UNITDSPR.NS",
    "Stock": "UNITDSPR",
    "CMP": 1449.5,
@@ -104,7 +104,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "02-12-2026",
+   "Date": "03-12-2026",
    "Ticker": "INDIANB.NS",
    "Stock": "INDIANB",
    "CMP": 921.0,
@@ -118,7 +118,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "02-12-2026",
+   "Date": "03-12-2026",
    "Ticker": "NH.NS",
    "Stock": "NH",
    "CMP": 1981.6,
@@ -132,7 +132,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "02-12-2026",
+   "Date": "03-12-2026",
    "Ticker": "BANKINDIA.NS",
    "Stock": "BANKINDIA",
    "CMP": 164.86,
@@ -146,7 +146,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "02-12-2026",
+   "Date": "03-12-2026",
    "Ticker": "PERSISTENT.NS",
    "Stock": "PERSISTENT",
    "CMP": 6183.0,
@@ -160,7 +160,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "02-12-2026",
+   "Date": "03-12-2026",
    "Ticker": "ITCHOTELS.NS",
    "Stock": "ITCHOTELS",
    "CMP": 197.08,
@@ -174,7 +174,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "02-12-2026",
+   "Date": "03-12-2026",
    "Ticker": "LODHA.NS",
    "Stock": "LODHA",
    "CMP": 1248.4,
@@ -188,7 +188,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "02-12-2026",
+   "Date": "03-12-2026",
    "Ticker": "LTTS.NS",
    "Stock": "LTTS",
    "CMP": 4359.4,
