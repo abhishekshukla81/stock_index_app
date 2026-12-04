@@ -1,12 +1,12 @@
 {
  "index": "NASDAQ 100",
- "generated_at": "2026-12-03T21:43:17+00:00",
+ "generated_at": "2026-12-04T11:11:30+00:00",
  "total": 101,
  "no_data": 0,
  "count": 5,
  "rows": [
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "EXC",
    "Stock": "EXC",
    "CMP": 46.26,
@@ -20,21 +20,21 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "LIN",
    "Stock": "LIN",
    "CMP": 528.14,
-   "52W High": 544.85,
+   "52W High": 543.18,
    "52W High Date": "02-07-2026",
-   "30 DMA": 517.7,
-   "50 DMA": 504.59,
-   "200 DMA": 498.33,
-   "200 DMA Dist %": 5.98,
+   "30 DMA": 516.17,
+   "50 DMA": 503.08,
+   "200 DMA": 496.81,
+   "200 DMA Dist %": 6.31,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "PAYX",
    "Stock": "PAYX",
    "CMP": 115.3,
@@ -48,7 +48,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "GEHC",
    "Stock": "GEHC",
    "CMP": 82.72,
@@ -62,10 +62,10 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "IDXX",
    "Stock": "IDXX",
-   "CMP": 712.04,
+   "CMP": 712.05,
    "52W High": 725.93,
    "52W High Date": "03-12-2025",
    "30 DMA": 666.03,

@@ -1,12 +1,12 @@
 {
  "index": "S&P 500",
- "generated_at": "2026-12-03T21:43:12+00:00",
+ "generated_at": "2026-12-04T11:11:26+00:00",
  "total": 502,
  "no_data": 0,
  "count": 46,
  "rows": [
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "NI",
    "Stock": "NI",
    "CMP": 44.81,
@@ -20,7 +20,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "FE",
    "Stock": "FE",
    "CMP": 47.19,
@@ -34,7 +34,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "EXC",
    "Stock": "EXC",
    "CMP": 46.26,
@@ -48,7 +48,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "VZ",
    "Stock": "VZ",
    "CMP": 47.43,
@@ -62,7 +62,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "AON",
    "Stock": "AON",
    "CMP": 334.87,
@@ -76,7 +76,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "ES",
    "Stock": "ES",
    "CMP": 71.87,
@@ -90,7 +90,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "SO",
    "Stock": "SO",
    "CMP": 96.15,
@@ -104,7 +104,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "LNT",
    "Stock": "LNT",
    "CMP": 73.86,
@@ -118,7 +118,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "AEE",
    "Stock": "AEE",
    "CMP": 114.24,
@@ -132,7 +132,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "TSCO",
    "Stock": "TSCO",
    "CMP": 37.75,
@@ -146,7 +146,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "OTIS",
    "Stock": "OTIS",
    "CMP": 78.42,
@@ -160,21 +160,21 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "LIN",
    "Stock": "LIN",
    "CMP": 528.14,
-   "52W High": 544.85,
+   "52W High": 543.18,
    "52W High Date": "02-07-2026",
-   "30 DMA": 517.7,
-   "50 DMA": 504.59,
-   "200 DMA": 498.33,
-   "200 DMA Dist %": 5.98,
+   "30 DMA": 516.17,
+   "50 DMA": 503.08,
+   "200 DMA": 496.81,
+   "200 DMA Dist %": 6.31,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "DPZ",
    "Stock": "DPZ",
    "CMP": 356.46,
@@ -188,7 +188,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "KIM",
    "Stock": "KIM",
    "CMP": 25.4,
@@ -202,7 +202,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "KMB",
    "Stock": "KMB",
    "CMP": 109.56,
@@ -216,7 +216,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "TSN",
    "Stock": "TSN",
    "CMP": 62.68,
@@ -230,7 +230,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "AOS",
    "Stock": "AOS",
    "CMP": 66.37,
@@ -244,7 +244,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "D",
    "Stock": "D",
    "CMP": 69.83,
@@ -258,7 +258,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "KHC",
    "Stock": "KHC",
    "CMP": 25.45,
@@ -272,21 +272,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
-   "Ticker": "HD",
-   "Stock": "HD",
-   "CMP": 354.87,
-   "52W High": 382.74,
-   "52W High Date": "13-02-2026",
-   "30 DMA": 342.74,
-   "50 DMA": 323.45,
-   "200 DMA": 327.68,
-   "200 DMA Dist %": 8.3,
-   "CAR Status": "Positive",
-   "Action": "Positive Breakout"
-  },
-  {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "FOXA",
    "Stock": "FOXA",
    "CMP": 67.13,
@@ -300,7 +286,21 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
+   "Ticker": "HD",
+   "Stock": "HD",
+   "CMP": 354.87,
+   "52W High": 380.24,
+   "52W High Date": "13-02-2026",
+   "30 DMA": 340.58,
+   "50 DMA": 321.38,
+   "200 DMA": 325.55,
+   "200 DMA Dist %": 9.01,
+   "CAR Status": "Positive",
+   "Action": "Positive Breakout"
+  },
+  {
+   "Date": "04-12-2026",
    "Ticker": "SHW",
    "Stock": "SHW",
    "CMP": 360.52,
@@ -314,7 +314,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "LOW",
    "Stock": "LOW",
    "CMP": 238.08,
@@ -328,7 +328,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "AVY",
    "Stock": "AVY",
    "CMP": 185.55,
@@ -342,7 +342,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "LUV",
    "Stock": "LUV",
    "CMP": 47.13,
@@ -356,7 +356,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "LMT",
    "Stock": "LMT",
    "CMP": 618.28,
@@ -370,7 +370,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "FERG",
    "Stock": "FERG",
    "CMP": 260.63,
@@ -384,7 +384,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "SPGI",
    "Stock": "SPGI",
    "CMP": 461.07,
@@ -398,7 +398,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "PPG",
    "Stock": "PPG",
    "CMP": 124.41,
@@ -412,7 +412,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "PAYX",
    "Stock": "PAYX",
    "CMP": 115.3,
@@ -426,7 +426,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "COR",
    "Stock": "COR",
    "CMP": 352.2,
@@ -440,7 +440,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "JKHY",
    "Stock": "JKHY",
    "CMP": 172.65,
@@ -454,7 +454,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "ALL",
    "Stock": "ALL",
    "CMP": 262.86,
@@ -468,7 +468,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "ERIE",
    "Stock": "ERIE",
    "CMP": 275.03,
@@ -482,7 +482,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "BRO",
    "Stock": "BRO",
    "CMP": 75.61,
@@ -496,7 +496,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "CMG",
    "Stock": "CMG",
    "CMP": 38.6,
@@ -510,7 +510,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "STE",
    "Stock": "STE",
    "CMP": 255.99,
@@ -524,7 +524,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "CLX",
    "Stock": "CLX",
    "CMP": 111.99,
@@ -538,7 +538,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "RCL",
    "Stock": "RCL",
    "CMP": 333.1,
@@ -552,7 +552,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "GEHC",
    "Stock": "GEHC",
    "CMP": 82.72,
@@ -566,7 +566,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "BAX",
    "Stock": "BAX",
    "CMP": 25.99,
@@ -580,7 +580,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "GPN",
    "Stock": "GPN",
    "CMP": 95.59,
@@ -594,7 +594,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "TYL",
    "Stock": "TYL",
    "CMP": 418.0,
@@ -608,10 +608,10 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "IDXX",
    "Stock": "IDXX",
-   "CMP": 712.04,
+   "CMP": 712.05,
    "52W High": 725.93,
    "52W High Date": "03-12-2025",
    "30 DMA": 666.03,
@@ -622,7 +622,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "EL",
    "Stock": "EL",
    "CMP": 116.13,
@@ -636,7 +636,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "03-12-2026",
+   "Date": "04-12-2026",
    "Ticker": "ACN",
    "Stock": "ACN",
    "CMP": 249.7,
