@@ -1,12 +1,12 @@
 {
  "index": "NIFTY 500",
- "generated_at": "2026-12-04T11:12:04+00:00",
- "total": 501,
+ "generated_at": "2026-12-05T03:46:11+00:00",
+ "total": 500,
  "no_data": 1,
- "count": 64,
+ "count": 66,
  "rows": [
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "CEATLTD.NS",
    "Stock": "CEATLTD",
    "CMP": 3464.2,
@@ -20,7 +20,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "CENTRALBK.NS",
    "Stock": "CENTRALBK",
    "CMP": 32.89,
@@ -34,7 +34,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "JSWCEMENT.NS",
    "Stock": "JSWCEMENT",
    "CMP": 126.14,
@@ -48,7 +48,21 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
+   "Ticker": "JKCEMENT.NS",
+   "Stock": "JKCEMENT",
+   "CMP": 5364.5,
+   "52W High": 5954.84,
+   "52W High Date": "22-04-2026",
+   "30 DMA": 5186.99,
+   "50 DMA": 5100.82,
+   "200 DMA": 5286.45,
+   "200 DMA Dist %": 1.48,
+   "CAR Status": "Positive",
+   "Action": "Positive Breakout"
+  },
+  {
+   "Date": "05-12-2026",
    "Ticker": "IOC.NS",
    "Stock": "IOC",
    "CMP": 144.31,
@@ -62,7 +76,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "RELIANCE.NS",
    "Stock": "RELIANCE",
    "CMP": 1341.6,
@@ -76,7 +90,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "SUNPHARMA.NS",
    "Stock": "SUNPHARMA",
    "CMP": 1872.4,
@@ -90,7 +104,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "HDFCAMC.NS",
    "Stock": "HDFCAMC",
    "CMP": 2612.0,
@@ -104,49 +118,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
-   "Ticker": "DELHIVERY.NS",
-   "Stock": "DELHIVERY",
-   "CMP": 459.75,
-   "52W High": 520.3,
-   "52W High Date": "10-07-2026",
-   "30 DMA": 431.17,
-   "50 DMA": 422.65,
-   "200 DMA": 446.96,
-   "200 DMA Dist %": 2.86,
-   "CAR Status": "Positive",
-   "Action": "Positive Breakout"
-  },
-  {
-   "Date": "04-12-2026",
-   "Ticker": "TATACONSUM.NS",
-   "Stock": "TATACONSUM",
-   "CMP": 1117.8,
-   "52W High": 1260.34,
-   "52W High Date": "11-05-2026",
-   "30 DMA": 1082.74,
-   "50 DMA": 1037.67,
-   "200 DMA": 1085.26,
-   "200 DMA Dist %": 3.0,
-   "CAR Status": "Positive",
-   "Action": "Positive Breakout"
-  },
-  {
-   "Date": "04-12-2026",
-   "Ticker": "MARUTI.NS",
-   "Stock": "MARUTI",
-   "CMP": 13521.0,
-   "52W High": 17120.06,
-   "52W High Date": "06-01-2026",
-   "30 DMA": 12735.0,
-   "50 DMA": 12287.3,
-   "200 DMA": 13126.26,
-   "200 DMA Dist %": 3.01,
-   "CAR Status": "Positive",
-   "Action": "Positive Breakout"
-  },
-  {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "ASIANPAINT.NS",
    "Stock": "ASIANPAINT",
    "CMP": 2576.3,
@@ -160,7 +132,49 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
+   "Ticker": "DELHIVERY.NS",
+   "Stock": "DELHIVERY",
+   "CMP": 460.7,
+   "52W High": 520.3,
+   "52W High Date": "10-07-2026",
+   "30 DMA": 428.81,
+   "50 DMA": 422.16,
+   "200 DMA": 446.84,
+   "200 DMA Dist %": 3.1,
+   "CAR Status": "Positive",
+   "Action": "Positive Breakout"
+  },
+  {
+   "Date": "05-12-2026",
+   "Ticker": "MARUTI.NS",
+   "Stock": "MARUTI",
+   "CMP": 13590.0,
+   "52W High": 17120.06,
+   "52W High Date": "06-01-2026",
+   "30 DMA": 12657.63,
+   "50 DMA": 12259.94,
+   "200 DMA": 13133.64,
+   "200 DMA Dist %": 3.47,
+   "CAR Status": "Positive",
+   "Action": "Positive Breakout"
+  },
+  {
+   "Date": "05-12-2026",
+   "Ticker": "TATACONSUM.NS",
+   "Stock": "TATACONSUM",
+   "CMP": 1125.8,
+   "52W High": 1260.34,
+   "52W High Date": "11-05-2026",
+   "30 DMA": 1077.83,
+   "50 DMA": 1035.33,
+   "200 DMA": 1085.38,
+   "200 DMA Dist %": 3.72,
+   "CAR Status": "Positive",
+   "Action": "Positive Breakout"
+  },
+  {
+   "Date": "05-12-2026",
    "Ticker": "KIMS.NS",
    "Stock": "KIMS",
    "CMP": 769.8,
@@ -174,35 +188,35 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
-   "Ticker": "HEROMOTOCO.NS",
-   "Stock": "HEROMOTOCO",
-   "CMP": 5413.0,
-   "52W High": 6138.79,
-   "52W High Date": "05-12-2025",
-   "30 DMA": 5390.2,
-   "50 DMA": 5296.58,
-   "200 DMA": 5212.87,
-   "200 DMA Dist %": 3.84,
+   "Date": "05-12-2026",
+   "Ticker": "BALKRISIND.NS",
+   "Stock": "BALKRISIND",
+   "CMP": 2314.3,
+   "52W High": 2702.26,
+   "52W High Date": "10-02-2026",
+   "30 DMA": 2259.35,
+   "50 DMA": 2190.38,
+   "200 DMA": 2230.71,
+   "200 DMA Dist %": 3.75,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "PGEL.NS",
    "Stock": "PGEL",
-   "CMP": 568.4,
+   "CMP": 569.0,
    "52W High": 630.35,
    "52W High Date": "07-08-2026",
-   "30 DMA": 548.38,
-   "50 DMA": 533.55,
-   "200 DMA": 546.22,
-   "200 DMA Dist %": 4.06,
+   "30 DMA": 545.84,
+   "50 DMA": 532.91,
+   "200 DMA": 546.39,
+   "200 DMA Dist %": 4.14,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "LT.NS",
    "Stock": "LT",
    "CMP": 4110.7,
@@ -216,7 +230,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "IREDA.NS",
    "Stock": "IREDA",
    "CMP": 124.54,
@@ -230,7 +244,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "MSUMI.NS",
    "Stock": "MSUMI",
    "CMP": 40.37,
@@ -244,49 +258,63 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
-   "Ticker": "CHOICEIN.NS",
-   "Stock": "CHOICEIN",
-   "CMP": 771.8,
-   "52W High": 850.3,
-   "52W High Date": "02-01-2026",
-   "30 DMA": 739.71,
-   "50 DMA": 737.44,
-   "200 DMA": 731.34,
-   "200 DMA Dist %": 5.53,
-   "CAR Status": "Positive",
-   "Action": "Positive Breakout"
-  },
-  {
-   "Date": "04-12-2026",
-   "Ticker": "BALKRISIND.NS",
-   "Stock": "BALKRISIND",
-   "CMP": 2356.7,
-   "52W High": 2702.26,
-   "52W High Date": "10-02-2026",
-   "30 DMA": 2270.04,
-   "50 DMA": 2193.25,
-   "200 DMA": 2228.98,
-   "200 DMA Dist %": 5.73,
-   "CAR Status": "Positive",
-   "Action": "Positive Breakout"
-  },
-  {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "INDIANB.NS",
    "Stock": "INDIANB",
-   "CMP": 913.4,
+   "CMP": 905.6,
    "52W High": 970.87,
    "52W High Date": "26-02-2026",
-   "30 DMA": 903.35,
-   "50 DMA": 872.82,
-   "200 DMA": 863.86,
-   "200 DMA Dist %": 5.74,
+   "30 DMA": 901.53,
+   "50 DMA": 871.37,
+   "200 DMA": 863.72,
+   "200 DMA Dist %": 4.85,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
+   "Ticker": "PIDILITIND.NS",
+   "Stock": "PIDILITIND",
+   "CMP": 1589.2,
+   "52W High": 1701.5,
+   "52W High Date": "12-08-2026",
+   "30 DMA": 1537.99,
+   "50 DMA": 1524.2,
+   "200 DMA": 1505.68,
+   "200 DMA Dist %": 5.55,
+   "CAR Status": "Positive",
+   "Action": "Positive Breakout"
+  },
+  {
+   "Date": "05-12-2026",
+   "Ticker": "CHOLAFIN.NS",
+   "Stock": "CHOLAFIN",
+   "CMP": 1775.0,
+   "52W High": 1940.0,
+   "52W High Date": "06-08-2026",
+   "30 DMA": 1727.79,
+   "50 DMA": 1686.55,
+   "200 DMA": 1680.55,
+   "200 DMA Dist %": 5.62,
+   "CAR Status": "Positive",
+   "Action": "Positive Breakout"
+  },
+  {
+   "Date": "05-12-2026",
+   "Ticker": "UNITDSPR.NS",
+   "Stock": "UNITDSPR",
+   "CMP": 1450.0,
+   "52W High": 1556.0,
+   "52W High Date": "21-08-2026",
+   "30 DMA": 1396.31,
+   "50 DMA": 1388.46,
+   "200 DMA": 1371.49,
+   "200 DMA Dist %": 5.72,
+   "CAR Status": "Positive",
+   "Action": "Positive Breakout"
+  },
+  {
+   "Date": "05-12-2026",
    "Ticker": "ITC.NS",
    "Stock": "ITC",
    "CMP": 302.15,
@@ -300,7 +328,35 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
+   "Ticker": "SIGNATURE.NS",
+   "Stock": "SIGNATURE",
+   "CMP": 858.8,
+   "52W High": 1146.5,
+   "52W High Date": "19-12-2025",
+   "30 DMA": 775.92,
+   "50 DMA": 760.72,
+   "200 DMA": 810.24,
+   "200 DMA Dist %": 5.99,
+   "CAR Status": "Positive",
+   "Action": "Positive Breakout"
+  },
+  {
+   "Date": "05-12-2026",
+   "Ticker": "BLUESTARCO.NS",
+   "Stock": "BLUESTARCO",
+   "CMP": 1760.0,
+   "52W High": 2006.86,
+   "52W High Date": "18-02-2026",
+   "30 DMA": 1642.03,
+   "50 DMA": 1605.39,
+   "200 DMA": 1660.41,
+   "200 DMA Dist %": 6.0,
+   "CAR Status": "Positive",
+   "Action": "Positive Breakout"
+  },
+  {
+   "Date": "05-12-2026",
    "Ticker": "SAGILITY.NS",
    "Stock": "SAGILITY",
    "CMP": 45.1,
@@ -314,35 +370,21 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
-   "Ticker": "BLUESTARCO.NS",
-   "Stock": "BLUESTARCO",
-   "CMP": 1763.0,
-   "52W High": 2006.86,
-   "52W High Date": "18-02-2026",
-   "30 DMA": 1649.0,
-   "50 DMA": 1609.35,
-   "200 DMA": 1659.53,
-   "200 DMA Dist %": 6.23,
+   "Date": "05-12-2026",
+   "Ticker": "AIIL.NS",
+   "Stock": "AIIL",
+   "CMP": 546.25,
+   "52W High": 667.9,
+   "52W High Date": "13-01-2026",
+   "30 DMA": 541.6,
+   "50 DMA": 545.25,
+   "200 DMA": 515.12,
+   "200 DMA Dist %": 6.04,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
-   "Ticker": "UNITDSPR.NS",
-   "Stock": "UNITDSPR",
-   "CMP": 1468.0,
-   "52W High": 1556.0,
-   "52W High Date": "21-08-2026",
-   "30 DMA": 1402.03,
-   "50 DMA": 1389.88,
-   "200 DMA": 1371.83,
-   "200 DMA Dist %": 7.01,
-   "CAR Status": "Positive",
-   "Action": "Positive Breakout"
-  },
-  {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "M&M.NS",
    "Stock": "M&M",
    "CMP": 3385.0,
@@ -356,35 +398,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
-   "Ticker": "SIGNATURE.NS",
-   "Stock": "SIGNATURE",
-   "CMP": 867.55,
-   "52W High": 1146.5,
-   "52W High Date": "19-12-2025",
-   "30 DMA": 781.01,
-   "50 DMA": 762.83,
-   "200 DMA": 809.82,
-   "200 DMA Dist %": 7.13,
-   "CAR Status": "Positive",
-   "Action": "Positive Breakout"
-  },
-  {
-   "Date": "04-12-2026",
-   "Ticker": "MAXHEALTH.NS",
-   "Stock": "MAXHEALTH",
-   "CMP": 1087.8,
-   "52W High": 1160.74,
-   "52W High Date": "28-11-2025",
-   "30 DMA": 967.65,
-   "50 DMA": 949.54,
-   "200 DMA": 1013.29,
-   "200 DMA Dist %": 7.35,
-   "CAR Status": "Positive",
-   "Action": "Positive Breakout"
-  },
-  {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "AFFLE.NS",
    "Stock": "AFFLE",
    "CMP": 1615.1,
@@ -398,7 +412,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "CIPLA.NS",
    "Stock": "CIPLA",
    "CMP": 1470.0,
@@ -412,7 +426,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "NAUKRI.NS",
    "Stock": "NAUKRI",
    "CMP": 1207.4,
@@ -426,7 +440,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "BAJFINANCE.NS",
    "Stock": "BAJFINANCE",
    "CMP": 1060.5,
@@ -440,21 +454,21 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
-   "Ticker": "AIIL.NS",
-   "Stock": "AIIL",
-   "CMP": 557.15,
-   "52W High": 667.9,
-   "52W High Date": "13-01-2026",
-   "30 DMA": 542.78,
-   "50 DMA": 545.2,
-   "200 DMA": 515.42,
-   "200 DMA Dist %": 8.1,
+   "Date": "05-12-2026",
+   "Ticker": "NUVOCO.NS",
+   "Stock": "NUVOCO",
+   "CMP": 352.5,
+   "52W High": 377.25,
+   "52W High Date": "15-07-2026",
+   "30 DMA": 345.66,
+   "50 DMA": 339.27,
+   "200 DMA": 325.5,
+   "200 DMA Dist %": 8.29,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "SBIN.NS",
    "Stock": "SBIN",
    "CMP": 1126.9,
@@ -468,7 +482,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "KFINTECH.NS",
    "Stock": "KFINTECH",
    "CMP": 982.0,
@@ -482,7 +496,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "TCS.NS",
    "Stock": "TCS",
    "CMP": 2546.0,
@@ -496,21 +510,21 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
-   "Ticker": "LEMONTREE.NS",
-   "Stock": "LEMONTREE",
-   "CMP": 124.04,
-   "52W High": 164.9,
-   "52W High Date": "09-12-2025",
-   "30 DMA": 118.92,
-   "50 DMA": 114.96,
-   "200 DMA": 113.01,
-   "200 DMA Dist %": 9.76,
+   "Date": "05-12-2026",
+   "Ticker": "MAXHEALTH.NS",
+   "Stock": "MAXHEALTH",
+   "CMP": 1110.0,
+   "52W High": 1160.74,
+   "52W High Date": "28-11-2025",
+   "30 DMA": 958.72,
+   "50 DMA": 949.12,
+   "200 DMA": 1012.95,
+   "200 DMA Dist %": 9.58,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "NH.NS",
    "Stock": "NH",
    "CMP": 2033.1,
@@ -524,7 +538,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "STARHEALTH.NS",
    "Stock": "STARHEALTH",
    "CMP": 589.0,
@@ -538,7 +552,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "BELRISE.NS",
    "Stock": "BELRISE",
    "CMP": 242.64,
@@ -552,7 +566,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "CDSL.NS",
    "Stock": "CDSL",
    "CMP": 1434.0,
@@ -566,21 +580,35 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
-   "Ticker": "NUVOCO.NS",
-   "Stock": "NUVOCO",
-   "CMP": 361.1,
-   "52W High": 377.25,
-   "52W High Date": "15-07-2026",
-   "30 DMA": 346.64,
-   "50 DMA": 339.88,
-   "200 DMA": 325.57,
-   "200 DMA Dist %": 10.91,
+   "Date": "05-12-2026",
+   "Ticker": "LEMONTREE.NS",
+   "Stock": "LEMONTREE",
+   "CMP": 125.41,
+   "52W High": 164.9,
+   "52W High Date": "09-12-2025",
+   "30 DMA": 118.44,
+   "50 DMA": 114.6,
+   "200 DMA": 113.06,
+   "200 DMA Dist %": 10.93,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
+   "Ticker": "PRIVISCL.NS",
+   "Stock": "PRIVISCL",
+   "CMP": 3705.5,
+   "52W High": 3734.59,
+   "52W High Date": "02-07-2026",
+   "30 DMA": 3451.99,
+   "50 DMA": 3459.34,
+   "200 DMA": 3325.14,
+   "200 DMA Dist %": 11.44,
+   "CAR Status": "Positive",
+   "Action": "Positive Breakout"
+  },
+  {
+   "Date": "05-12-2026",
    "Ticker": "HDFCBANK.NS",
    "Stock": "HDFCBANK",
    "CMP": 862.1,
@@ -594,7 +622,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "BANKBARODA.NS",
    "Stock": "BANKBARODA",
    "CMP": 289.0,
@@ -608,7 +636,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "EIHOTEL.NS",
    "Stock": "EIHOTEL",
    "CMP": 351.25,
@@ -622,7 +650,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "HCLTECH.NS",
    "Stock": "HCLTECH",
    "CMP": 1438.8,
@@ -636,7 +664,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "FSL.NS",
    "Stock": "FSL",
    "CMP": 292.25,
@@ -650,7 +678,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "RBLBANK.NS",
    "Stock": "RBLBANK",
    "CMP": 408.9,
@@ -664,7 +692,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "INDIGO.NS",
    "Stock": "INDIGO",
    "CMP": 5563.5,
@@ -678,35 +706,35 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "JSWINFRA.NS",
    "Stock": "JSWINFRA",
-   "CMP": 353.1,
+   "CMP": 352.1,
    "52W High": 367.6,
    "52W High Date": "22-09-2026",
-   "30 DMA": 338.36,
-   "50 DMA": 342.3,
-   "200 DMA": 306.55,
-   "200 DMA Dist %": 15.19,
+   "30 DMA": 337.28,
+   "50 DMA": 342.23,
+   "200 DMA": 306.1,
+   "200 DMA Dist %": 15.03,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "PERSISTENT.NS",
    "Stock": "PERSISTENT",
-   "CMP": 6160.0,
+   "CMP": 6148.0,
    "52W High": 6517.4,
    "52W High Date": "22-12-2025",
-   "30 DMA": 6041.48,
-   "50 DMA": 5844.69,
-   "200 DMA": 5304.67,
-   "200 DMA Dist %": 16.12,
+   "30 DMA": 6031.43,
+   "50 DMA": 5830.47,
+   "200 DMA": 5303.13,
+   "200 DMA Dist %": 15.93,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "GRAPHITE.NS",
    "Stock": "GRAPHITE",
    "CMP": 826.25,
@@ -720,7 +748,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "BANKINDIA.NS",
    "Stock": "BANKINDIA",
    "CMP": 168.59,
@@ -734,7 +762,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "TRENT.NS",
    "Stock": "TRENT",
    "CMP": 3354.3,
@@ -748,7 +776,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "BSE.NS",
    "Stock": "BSE",
    "CMP": 4121.4,
@@ -762,21 +790,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
-   "Ticker": "BBOX.NS",
-   "Stock": "BBOX",
-   "CMP": 909.95,
-   "52W High": 1076.74,
-   "52W High Date": "04-06-2026",
-   "30 DMA": 858.12,
-   "50 DMA": 856.04,
-   "200 DMA": 769.15,
-   "200 DMA Dist %": 18.31,
-   "CAR Status": "Positive",
-   "Action": "Positive Breakout"
-  },
-  {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "GESHIP.NS",
    "Stock": "GESHIP",
    "CMP": 1683.7,
@@ -790,7 +804,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "PWL.NS",
    "Stock": "PWL",
    "CMP": 139.08,
@@ -804,63 +818,63 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "FORCEMOT.NS",
    "Stock": "FORCEMOT",
-   "CMP": 22945.0,
+   "CMP": 22920.0,
    "52W High": 25702.88,
    "52W High Date": "17-02-2026",
-   "30 DMA": 19334.77,
-   "50 DMA": 18451.02,
-   "200 DMA": 19328.04,
-   "200 DMA Dist %": 18.71,
+   "30 DMA": 19132.77,
+   "50 DMA": 18341.82,
+   "200 DMA": 19331.09,
+   "200 DMA Dist %": 18.57,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "LODHA.NS",
    "Stock": "LODHA",
-   "CMP": 1244.0,
+   "CMP": 1245.0,
    "52W High": 1311.74,
    "52W High Date": "29-07-2026",
-   "30 DMA": 1155.14,
-   "50 DMA": 1132.84,
-   "200 DMA": 1038.56,
-   "200 DMA Dist %": 19.78,
+   "30 DMA": 1147.5,
+   "50 DMA": 1130.72,
+   "200 DMA": 1037.8,
+   "200 DMA Dist %": 19.97,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "ITCHOTELS.NS",
    "Stock": "ITCHOTELS",
-   "CMP": 198.64,
+   "CMP": 198.74,
    "52W High": 210.23,
    "52W High Date": "27-11-2025",
-   "30 DMA": 178.17,
-   "50 DMA": 170.45,
-   "200 DMA": 164.68,
-   "200 DMA Dist %": 20.62,
+   "30 DMA": 176.76,
+   "50 DMA": 169.6,
+   "200 DMA": 164.61,
+   "200 DMA Dist %": 20.73,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
-   "Ticker": "COHANCE.NS",
-   "Stock": "COHANCE",
-   "CMP": 515.6,
-   "52W High": 574.7,
-   "52W High Date": "27-11-2025",
-   "30 DMA": 469.04,
-   "50 DMA": 462.38,
-   "200 DMA": 418.1,
-   "200 DMA Dist %": 23.32,
+   "Date": "05-12-2026",
+   "Ticker": "BBOX.NS",
+   "Stock": "BBOX",
+   "CMP": 944.35,
+   "52W High": 1076.74,
+   "52W High Date": "04-06-2026",
+   "30 DMA": 857.68,
+   "50 DMA": 854.47,
+   "200 DMA": 767.44,
+   "200 DMA Dist %": 23.05,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "LTTS.NS",
    "Stock": "LTTS",
    "CMP": 4336.3,
@@ -874,7 +888,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
    "Ticker": "AEGISVOPAK.NS",
    "Stock": "AEGISVOPAK",
    "CMP": 301.3,
@@ -888,7 +902,21 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "04-12-2026",
+   "Date": "05-12-2026",
+   "Ticker": "COHANCE.NS",
+   "Stock": "COHANCE",
+   "CMP": 520.45,
+   "52W High": 574.7,
+   "52W High Date": "27-11-2025",
+   "30 DMA": 467.25,
+   "50 DMA": 461.27,
+   "200 DMA": 417.29,
+   "200 DMA Dist %": 24.72,
+   "CAR Status": "Positive",
+   "Action": "Positive Breakout"
+  },
+  {
+   "Date": "05-12-2026",
    "Ticker": "CPPLUS.NS",
    "Stock": "CPPLUS",
    "CMP": 4194.0,
