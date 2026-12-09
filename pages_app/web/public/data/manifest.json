@@ -1,76 +1,76 @@
 {
- "generated_at": "2026-12-08T07:49:57+00:00",
+ "generated_at": "2026-12-09T06:58:11+00:00",
  "indices": [
   {
    "name": "S&P 500",
    "file": "s-p-500.json",
    "xlsx": "s-p-500.xlsx",
-   "count": 72,
-   "total": 503,
-   "generated_at": "2026-12-08T07:50:21+00:00",
+   "count": 66,
+   "total": 504,
+   "generated_at": "2026-12-09T06:58:47+00:00",
    "stale": false
   },
   {
    "name": "NASDAQ 100",
    "file": "nasdaq-100.json",
    "xlsx": "nasdaq-100.xlsx",
-   "count": 10,
+   "count": 6,
    "total": 101,
-   "generated_at": "2026-12-08T07:50:26+00:00",
+   "generated_at": "2026-12-09T06:58:54+00:00",
    "stale": false
   },
   {
    "name": "DAX 40",
    "file": "dax-40.json",
    "xlsx": "dax-40.xlsx",
-   "count": 8,
+   "count": 10,
    "total": 40,
-   "generated_at": "2026-12-08T07:50:28+00:00",
+   "generated_at": "2026-12-09T06:58:57+00:00",
    "stale": false
   },
   {
    "name": "NIFTY 50",
    "file": "nifty-50.json",
    "xlsx": "nifty-50.xlsx",
-   "count": 19,
+   "count": 17,
    "total": 50,
-   "generated_at": "2026-12-08T07:50:32+00:00",
+   "generated_at": "2026-12-09T06:59:03+00:00",
    "stale": false
   },
   {
    "name": "NIFTY 100",
    "file": "nifty-100.json",
    "xlsx": "nifty-100.xlsx",
-   "count": 22,
+   "count": 20,
    "total": 100,
-   "generated_at": "2026-12-08T07:50:37+00:00",
+   "generated_at": "2026-12-09T06:59:10+00:00",
    "stale": false
   },
   {
    "name": "NIFTY 200",
    "file": "nifty-200.json",
    "xlsx": "nifty-200.xlsx",
-   "count": 31,
+   "count": 29,
    "total": 200,
-   "generated_at": "2026-12-08T07:50:46+00:00",
+   "generated_at": "2026-12-09T06:59:26+00:00",
    "stale": false
   },
   {
    "name": "NIFTY 500",
    "file": "nifty-500.json",
    "xlsx": "nifty-500.xlsx",
-   "count": 67,
+   "count": 64,
    "total": 500,
-   "generated_at": "2026-12-08T07:51:08+00:00",
+   "generated_at": "2026-12-09T06:59:50+00:00",
    "stale": false
   },
   {
    "name": "NIFTY MIDCAP 150",
    "file": "nifty-midcap-150.json",
    "xlsx": "nifty-midcap-150.xlsx",
-   "count": 17,
+   "count": 16,
    "total": 150,
-   "generated_at": "2026-12-08T07:51:15+00:00",
+   "generated_at": "2026-12-09T06:59:57+00:00",
    "stale": false
   }
  ]
