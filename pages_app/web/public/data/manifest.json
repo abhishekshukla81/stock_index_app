@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-09T06:58:11+00:00",
+ "generated_at": "2026-12-10T10:39:23+00:00",
  "indices": [
   {
    "name": "S&P 500",
    "file": "s-p-500.json",
    "xlsx": "s-p-500.xlsx",
-   "count": 66,
-   "total": 504,
-   "generated_at": "2026-12-09T06:58:47+00:00",
+   "count": 65,
+   "total": 503,
+   "generated_at": "2026-12-10T10:39:46+00:00",
    "stale": false
   },
   {
    "name": "NASDAQ 100",
    "file": "nasdaq-100.json",
    "xlsx": "nasdaq-100.xlsx",
-   "count": 6,
+   "count": 8,
    "total": 101,
-   "generated_at": "2026-12-09T06:58:54+00:00",
+   "generated_at": "2026-12-10T10:39:50+00:00",
    "stale": false
   },
   {
@@ -25,7 +25,7 @@
    "xlsx": "dax-40.xlsx",
    "count": 10,
    "total": 40,
-   "generated_at": "2026-12-09T06:58:57+00:00",
+   "generated_at": "2026-12-10T10:39:52+00:00",
    "stale": false
   },
   {
@@ -34,43 +34,43 @@
    "xlsx": "nifty-50.xlsx",
    "count": 17,
    "total": 50,
-   "generated_at": "2026-12-09T06:59:03+00:00",
+   "generated_at": "2026-12-10T10:39:56+00:00",
    "stale": false
   },
   {
    "name": "NIFTY 100",
    "file": "nifty-100.json",
    "xlsx": "nifty-100.xlsx",
-   "count": 20,
+   "count": 23,
    "total": 100,
-   "generated_at": "2026-12-09T06:59:10+00:00",
+   "generated_at": "2026-12-10T10:40:00+00:00",
    "stale": false
   },
   {
    "name": "NIFTY 200",
    "file": "nifty-200.json",
    "xlsx": "nifty-200.xlsx",
-   "count": 29,
+   "count": 30,
    "total": 200,
-   "generated_at": "2026-12-09T06:59:26+00:00",
+   "generated_at": "2026-12-10T10:40:09+00:00",
    "stale": false
   },
   {
    "name": "NIFTY 500",
    "file": "nifty-500.json",
    "xlsx": "nifty-500.xlsx",
-   "count": 64,
+   "count": 61,
    "total": 500,
-   "generated_at": "2026-12-09T06:59:50+00:00",
+   "generated_at": "2026-12-10T10:40:29+00:00",
    "stale": false
   },
   {
    "name": "NIFTY MIDCAP 150",
    "file": "nifty-midcap-150.json",
    "xlsx": "nifty-midcap-150.xlsx",
-   "count": 16,
+   "count": 11,
    "total": 150,
-   "generated_at": "2026-12-09T06:59:57+00:00",
+   "generated_at": "2026-12-10T10:40:35+00:00",
    "stale": false
   }
  ]
