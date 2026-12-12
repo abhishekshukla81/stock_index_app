@@ -1,12 +1,12 @@
 {
  "index": "NIFTY 500",
- "generated_at": "2026-12-11T11:43:08+00:00",
+ "generated_at": "2026-12-12T11:58:01+00:00",
  "total": 500,
  "no_data": 1,
  "count": 61,
  "rows": [
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "JSWCEMENT.NS",
    "Stock": "JSWCEMENT",
    "CMP": 124.65,
@@ -20,7 +20,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "IOC.NS",
    "Stock": "IOC",
    "CMP": 146.87,
@@ -34,7 +34,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "DELHIVERY.NS",
    "Stock": "DELHIVERY",
    "CMP": 467.0,
@@ -48,7 +48,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "ASIANPAINT.NS",
    "Stock": "ASIANPAINT",
    "CMP": 2616.6,
@@ -62,7 +62,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "SUNPHARMA.NS",
    "Stock": "SUNPHARMA",
    "CMP": 1927.0,
@@ -76,7 +76,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "MARUTI.NS",
    "Stock": "MARUTI",
    "CMP": 13750.0,
@@ -90,7 +90,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "SAGILITY.NS",
    "Stock": "SAGILITY",
    "CMP": 44.67,
@@ -104,7 +104,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "CHOICEIN.NS",
    "Stock": "CHOICEIN",
    "CMP": 769.4,
@@ -118,7 +118,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "HDFCAMC.NS",
    "Stock": "HDFCAMC",
    "CMP": 2682.5,
@@ -132,7 +132,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "HEROMOTOCO.NS",
    "Stock": "HEROMOTOCO",
    "CMP": 5502.5,
@@ -146,7 +146,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "TATACONSUM.NS",
    "Stock": "TATACONSUM",
    "CMP": 1146.1,
@@ -160,7 +160,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "LT.NS",
    "Stock": "LT",
    "CMP": 4163.5,
@@ -174,7 +174,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "BELRISE.NS",
    "Stock": "BELRISE",
    "CMP": 234.55,
@@ -188,7 +188,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "HINDUNILVR.NS",
    "Stock": "HINDUNILVR",
    "CMP": 2198.8,
@@ -202,7 +202,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "BALKRISIND.NS",
    "Stock": "BALKRISIND",
    "CMP": 2357.0,
@@ -216,7 +216,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "BLUESTARCO.NS",
    "Stock": "BLUESTARCO",
    "CMP": 1755.0,
@@ -230,7 +230,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "BRIGADE.NS",
    "Stock": "BRIGADE",
    "CMP": 593.25,
@@ -244,7 +244,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "MSUMI.NS",
    "Stock": "MSUMI",
    "CMP": 41.12,
@@ -258,7 +258,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "ABB.NS",
    "Stock": "ABB",
    "CMP": 7343.0,
@@ -272,7 +272,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "MAXHEALTH.NS",
    "Stock": "MAXHEALTH",
    "CMP": 1081.9,
@@ -286,7 +286,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "ENRIN.NS",
    "Stock": "ENRIN",
    "CMP": 3409.0,
@@ -300,7 +300,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "ITC.NS",
    "Stock": "ITC",
    "CMP": 305.5,
@@ -314,7 +314,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "INDIANB.NS",
    "Stock": "INDIANB",
    "CMP": 928.35,
@@ -328,7 +328,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "CEATLTD.NS",
    "Stock": "CEATLTD",
    "CMP": 3715.5,
@@ -342,7 +342,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "SIGNATURE.NS",
    "Stock": "SIGNATURE",
    "CMP": 873.8,
@@ -356,7 +356,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "CIPLA.NS",
    "Stock": "CIPLA",
    "CMP": 1496.0,
@@ -370,7 +370,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "CENTRALBK.NS",
    "Stock": "CENTRALBK",
    "CMP": 35.6,
@@ -384,7 +384,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "KFINTECH.NS",
    "Stock": "KFINTECH",
    "CMP": 986.9,
@@ -398,7 +398,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "LEMONTREE.NS",
    "Stock": "LEMONTREE",
    "CMP": 124.12,
@@ -412,7 +412,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "DEEPAKFERT.NS",
    "Stock": "DEEPAKFERT",
    "CMP": 1459.8,
@@ -426,7 +426,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "SBIN.NS",
    "Stock": "SBIN",
    "CMP": 1141.0,
@@ -440,7 +440,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "M&M.NS",
    "Stock": "M&M",
    "CMP": 3480.0,
@@ -454,7 +454,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "BAJFINANCE.NS",
    "Stock": "BAJFINANCE",
    "CMP": 1096.0,
@@ -468,7 +468,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "NUVOCO.NS",
    "Stock": "NUVOCO",
    "CMP": 362.65,
@@ -482,7 +482,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "TRENT.NS",
    "Stock": "TRENT",
    "CMP": 3225.0,
@@ -496,7 +496,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "SOLARINDS.NS",
    "Stock": "SOLARINDS",
    "CMP": 20025.0,
@@ -510,7 +510,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "HDFCBANK.NS",
    "Stock": "HDFCBANK",
    "CMP": 867.65,
@@ -524,7 +524,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "NAUKRI.NS",
    "Stock": "NAUKRI",
    "CMP": 1275.0,
@@ -538,7 +538,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "BHEL.NS",
    "Stock": "BHEL",
    "CMP": 433.75,
@@ -552,7 +552,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "TCS.NS",
    "Stock": "TCS",
    "CMP": 2646.6,
@@ -566,7 +566,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "GLAXO.NS",
    "Stock": "GLAXO",
    "CMP": 2884.8,
@@ -580,7 +580,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "MTARTECH.NS",
    "Stock": "MTARTECH",
    "CMP": 7118.5,
@@ -594,7 +594,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "FSL.NS",
    "Stock": "FSL",
    "CMP": 295.35,
@@ -608,7 +608,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "DATAPATTNS.NS",
    "Stock": "DATAPATTNS",
    "CMP": 4693.0,
@@ -622,7 +622,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "GRAPHITE.NS",
    "Stock": "GRAPHITE",
    "CMP": 816.55,
@@ -636,7 +636,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "RBLBANK.NS",
    "Stock": "RBLBANK",
    "CMP": 416.0,
@@ -650,7 +650,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "LODHA.NS",
    "Stock": "LODHA",
    "CMP": 1205.7,
@@ -664,7 +664,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "EIHOTEL.NS",
    "Stock": "EIHOTEL",
    "CMP": 363.15,
@@ -678,7 +678,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "BSE.NS",
    "Stock": "BSE",
    "CMP": 4085.0,
@@ -692,7 +692,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "BANKBARODA.NS",
    "Stock": "BANKBARODA",
    "CMP": 300.75,
@@ -706,7 +706,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "BALRAMCHIN.NS",
    "Stock": "BALRAMCHIN",
    "CMP": 691.55,
@@ -720,7 +720,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "NEULANDLAB.NS",
    "Stock": "NEULANDLAB",
    "CMP": 21985.0,
@@ -734,7 +734,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "PERSISTENT.NS",
    "Stock": "PERSISTENT",
    "CMP": 6361.0,
@@ -748,7 +748,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "HCLTECH.NS",
    "Stock": "HCLTECH",
    "CMP": 1536.1,
@@ -762,7 +762,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "ITCHOTELS.NS",
    "Stock": "ITCHOTELS",
    "CMP": 202.66,
@@ -776,7 +776,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "PWL.NS",
    "Stock": "PWL",
    "CMP": 145.78,
@@ -790,7 +790,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "LTTS.NS",
    "Stock": "LTTS",
    "CMP": 4449.4,
@@ -804,7 +804,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "SYRMA.NS",
    "Stock": "SYRMA",
    "CMP": 1637.5,
@@ -818,7 +818,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "AEGISVOPAK.NS",
    "Stock": "AEGISVOPAK",
    "CMP": 312.2,
@@ -832,7 +832,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "FORCEMOT.NS",
    "Stock": "FORCEMOT",
    "CMP": 24620.0,
@@ -846,7 +846,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "11-12-2026",
+   "Date": "12-12-2026",
    "Ticker": "AEGISLOG.NS",
    "Stock": "AEGISLOG",
    "CMP": 1398.2,
