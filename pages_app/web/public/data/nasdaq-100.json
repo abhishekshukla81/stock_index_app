@@ -1,35 +1,21 @@
 {
  "index": "NASDAQ 100",
- "generated_at": "2026-12-15T16:10:02+00:00",
+ "generated_at": "2026-12-16T09:57:07+00:00",
  "total": 101,
  "no_data": 0,
- "count": 2,
+ "count": 1,
  "rows": [
   {
-   "Date": "15-12-2026",
+   "Date": "16-12-2026",
    "Ticker": "ABNB",
    "Stock": "ABNB",
-   "CMP": 183.21,
+   "CMP": 185.78,
    "52W High": 190.5,
    "52W High Date": "25-08-2026",
-   "30 DMA": 181.02,
-   "50 DMA": 176.13,
-   "200 DMA": 154.92,
-   "200 DMA Dist %": 18.26,
-   "CAR Status": "Positive",
-   "Action": "Positive Breakout"
-  },
-  {
-   "Date": "15-12-2026",
-   "Ticker": "FTNT",
-   "Stock": "FTNT",
-   "CMP": 171.74,
-   "52W High": 194.75,
-   "52W High Date": "09-10-2026",
-   "30 DMA": 143.24,
-   "50 DMA": 155.88,
-   "200 DMA": 138.03,
-   "200 DMA Dist %": 24.42,
+   "30 DMA": 180.62,
+   "50 DMA": 175.75,
+   "200 DMA": 154.67,
+   "200 DMA Dist %": 20.11,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   }
