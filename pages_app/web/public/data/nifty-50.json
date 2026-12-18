@@ -1,12 +1,12 @@
 {
  "index": "NIFTY 50",
- "generated_at": "2026-12-17T02:41:09+00:00",
+ "generated_at": "2026-12-18T01:39:38+00:00",
  "total": 50,
  "no_data": 0,
  "count": 12,
  "rows": [
   {
-   "Date": "17-12-2026",
+   "Date": "18-12-2026",
    "Ticker": "ASIANPAINT.NS",
    "Stock": "ASIANPAINT",
    "CMP": 2583.3,
@@ -20,7 +20,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "17-12-2026",
+   "Date": "18-12-2026",
    "Ticker": "MARUTI.NS",
    "Stock": "MARUTI",
    "CMP": 13600.0,
@@ -34,7 +34,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "17-12-2026",
+   "Date": "18-12-2026",
    "Ticker": "ITC.NS",
    "Stock": "ITC",
    "CMP": 298.7,
@@ -48,7 +48,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "17-12-2026",
+   "Date": "18-12-2026",
    "Ticker": "HINDUNILVR.NS",
    "Stock": "HINDUNILVR",
    "CMP": 2175.0,
@@ -62,7 +62,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "17-12-2026",
+   "Date": "18-12-2026",
    "Ticker": "TATACONSUM.NS",
    "Stock": "TATACONSUM",
    "CMP": 1152.9,
@@ -76,7 +76,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "17-12-2026",
+   "Date": "18-12-2026",
    "Ticker": "LT.NS",
    "Stock": "LT",
    "CMP": 4290.0,
@@ -90,7 +90,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "17-12-2026",
+   "Date": "18-12-2026",
    "Ticker": "MAXHEALTH.NS",
    "Stock": "MAXHEALTH",
    "CMP": 1106.5,
@@ -104,7 +104,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "17-12-2026",
+   "Date": "18-12-2026",
    "Ticker": "TCS.NS",
    "Stock": "TCS",
    "CMP": 2562.1,
@@ -118,7 +118,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "17-12-2026",
+   "Date": "18-12-2026",
    "Ticker": "M&M.NS",
    "Stock": "M&M",
    "CMP": 3489.2,
@@ -132,7 +132,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "17-12-2026",
+   "Date": "18-12-2026",
    "Ticker": "BSE.NS",
    "Stock": "BSE",
    "CMP": 4038.0,
@@ -146,7 +146,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "17-12-2026",
+   "Date": "18-12-2026",
    "Ticker": "HDFCBANK.NS",
    "Stock": "HDFCBANK",
    "CMP": 879.0,
@@ -160,7 +160,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "17-12-2026",
+   "Date": "18-12-2026",
    "Ticker": "HCLTECH.NS",
    "Stock": "HCLTECH",
    "CMP": 1462.0,

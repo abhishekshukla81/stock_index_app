@@ -1,12 +1,12 @@
 {
  "index": "NASDAQ 100",
- "generated_at": "2026-12-17T02:41:02+00:00",
+ "generated_at": "2026-12-18T01:39:31+00:00",
  "total": 101,
  "no_data": 0,
  "count": 2,
  "rows": [
   {
-   "Date": "17-12-2026",
+   "Date": "18-12-2026",
    "Ticker": "ABNB",
    "Stock": "ABNB",
    "CMP": 182.21,
@@ -20,7 +20,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "17-12-2026",
+   "Date": "18-12-2026",
    "Ticker": "FTNT",
    "Stock": "FTNT",
    "CMP": 174.13,
