@@ -1,12 +1,12 @@
 {
  "index": "NASDAQ 100",
- "generated_at": "2026-12-22T03:27:52+00:00",
+ "generated_at": "2026-12-23T02:45:10+00:00",
  "total": 101,
  "no_data": 0,
- "count": 4,
+ "count": 5,
  "rows": [
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "CMCSA",
    "Stock": "CMCSA",
    "CMP": 26.23,
@@ -20,7 +20,21 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
+   "Ticker": "MDLN",
+   "Stock": "MDLN",
+   "CMP": 41.15,
+   "52W High": 49.99,
+   "52W High Date": "24-02-2026",
+   "30 DMA": 39.95,
+   "50 DMA": 38.07,
+   "200 DMA": 38.57,
+   "200 DMA Dist %": 6.69,
+   "CAR Status": "Positive",
+   "Action": "Positive Breakout"
+  },
+  {
+   "Date": "23-12-2026",
    "Ticker": "ABNB",
    "Stock": "ABNB",
    "CMP": 185.18,
@@ -34,7 +48,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "APP",
    "Stock": "APP",
    "CMP": 496.16,
@@ -48,7 +62,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "IDXX",
    "Stock": "IDXX",
    "CMP": 719.28,

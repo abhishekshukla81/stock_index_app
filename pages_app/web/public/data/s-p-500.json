@@ -1,12 +1,12 @@
 {
  "index": "S&P 500",
- "generated_at": "2026-12-22T03:27:43+00:00",
+ "generated_at": "2026-12-23T02:45:06+00:00",
  "total": 503,
  "no_data": 0,
  "count": 30,
  "rows": [
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "UDR",
    "Stock": "UDR",
    "CMP": 37.19,
@@ -20,7 +20,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "MCD",
    "Stock": "MCD",
    "CMP": 281.54,
@@ -34,7 +34,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "VMRK",
    "Stock": "VMRK",
    "CMP": 66.19,
@@ -48,7 +48,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "CMCSA",
    "Stock": "CMCSA",
    "CMP": 26.23,
@@ -62,7 +62,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "TDG",
    "Stock": "TDG",
    "CMP": 1279.04,
@@ -76,7 +76,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "TDY",
    "Stock": "TDY",
    "CMP": 675.84,
@@ -90,7 +90,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "IR",
    "Stock": "IR",
    "CMP": 85.04,
@@ -104,7 +104,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "VZ",
    "Stock": "VZ",
    "CMP": 50.18,
@@ -118,7 +118,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "RMD",
    "Stock": "RMD",
    "CMP": 241.25,
@@ -132,7 +132,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "LMT",
    "Stock": "LMT",
    "CMP": 609.81,
@@ -146,7 +146,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "UHS",
    "Stock": "UHS",
    "CMP": 190.11,
@@ -160,7 +160,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "DPZ",
    "Stock": "DPZ",
    "CMP": 365.79,
@@ -174,7 +174,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "SPGI",
    "Stock": "SPGI",
    "CMP": 465.43,
@@ -188,7 +188,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "VRSK",
    "Stock": "VRSK",
    "CMP": 206.69,
@@ -202,7 +202,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "HCA",
    "Stock": "HCA",
    "CMP": 492.43,
@@ -216,7 +216,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "DG",
    "Stock": "DG",
    "CMP": 138.99,
@@ -230,7 +230,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "RKT",
    "Stock": "RKT",
    "CMP": 15.79,
@@ -244,7 +244,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "FOX",
    "Stock": "FOX",
    "CMP": 64.13,
@@ -258,7 +258,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "FOXA",
    "Stock": "FOXA",
    "CMP": 71.76,
@@ -272,7 +272,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "CHTR",
    "Stock": "CHTR",
    "CMP": 174.92,
@@ -286,7 +286,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "TKO",
    "Stock": "TKO",
    "CMP": 220.4,
@@ -300,7 +300,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "IBM",
    "Stock": "IBM",
    "CMP": 281.44,
@@ -314,7 +314,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "CCL",
    "Stock": "CCL",
    "CMP": 31.09,
@@ -328,7 +328,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "BR",
    "Stock": "BR",
    "CMP": 192.26,
@@ -342,7 +342,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "DHR",
    "Stock": "DHR",
    "CMP": 238.5,
@@ -356,7 +356,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "CVNA",
    "Stock": "CVNA",
    "CMP": 81.05,
@@ -370,7 +370,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "ABNB",
    "Stock": "ABNB",
    "CMP": 185.18,
@@ -384,7 +384,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "FFIV",
    "Stock": "FFIV",
    "CMP": 453.54,
@@ -398,7 +398,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "APP",
    "Stock": "APP",
    "CMP": 496.16,
@@ -412,7 +412,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "22-12-2026",
+   "Date": "23-12-2026",
    "Ticker": "IDXX",
    "Stock": "IDXX",
    "CMP": 719.28,
