@@ -1,26 +1,26 @@
 {
  "index": "NIFTY 50",
- "generated_at": "2026-12-25T02:43:10+00:00",
+ "generated_at": "2026-12-26T02:32:09+00:00",
  "total": 50,
  "no_data": 0,
  "count": 5,
  "rows": [
   {
-   "Date": "25-12-2026",
+   "Date": "26-12-2026",
    "Ticker": "TATACONSUM.NS",
    "Stock": "TATACONSUM",
-   "CMP": 1159.7,
+   "CMP": 1140.0,
    "52W High": 1260.34,
    "52W High Date": "11-05-2026",
-   "30 DMA": 1135.93,
-   "50 DMA": 1084.34,
-   "200 DMA": 1085.34,
-   "200 DMA Dist %": 6.85,
+   "30 DMA": 1137.5,
+   "50 DMA": 1087.97,
+   "200 DMA": 1085.46,
+   "200 DMA Dist %": 5.02,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   },
   {
-   "Date": "25-12-2026",
+   "Date": "26-12-2026",
    "Ticker": "LT.NS",
    "Stock": "LT",
    "CMP": 4220.0,
@@ -34,7 +34,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "25-12-2026",
+   "Date": "26-12-2026",
    "Ticker": "MAXHEALTH.NS",
    "Stock": "MAXHEALTH",
    "CMP": 1095.2,
@@ -48,7 +48,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "25-12-2026",
+   "Date": "26-12-2026",
    "Ticker": "HDFCBANK.NS",
    "Stock": "HDFCBANK",
    "CMP": 859.8,
@@ -62,7 +62,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "25-12-2026",
+   "Date": "26-12-2026",
    "Ticker": "BSE.NS",
    "Stock": "BSE",
    "CMP": 4251.0,

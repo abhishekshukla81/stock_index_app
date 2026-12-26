@@ -1,12 +1,12 @@
 {
  "index": "DAX 40",
- "generated_at": "2026-12-25T02:43:07+00:00",
+ "generated_at": "2026-12-26T02:32:06+00:00",
  "total": 40,
  "no_data": 0,
  "count": 5,
  "rows": [
   {
-   "Date": "25-12-2026",
+   "Date": "26-12-2026",
    "Ticker": "EOAN.DE",
    "Stock": "EOAN",
    "CMP": 19.21,
@@ -20,7 +20,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "25-12-2026",
+   "Date": "26-12-2026",
    "Ticker": "P911.DE",
    "Stock": "P911",
    "CMP": 47.99,
@@ -34,7 +34,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "25-12-2026",
+   "Date": "26-12-2026",
    "Ticker": "LHA.DE",
    "Stock": "LHA",
    "CMP": 8.93,
@@ -48,7 +48,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "25-12-2026",
+   "Date": "26-12-2026",
    "Ticker": "AIR.DE",
    "Stock": "AIR",
    "CMP": 210.4,
@@ -62,7 +62,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "25-12-2026",
+   "Date": "26-12-2026",
    "Ticker": "QIA.DE",
    "Stock": "QIA",
    "CMP": 45.53,

@@ -1,12 +1,12 @@
 {
  "index": "NIFTY MIDCAP 150",
- "generated_at": "2026-12-25T02:43:52+00:00",
+ "generated_at": "2026-12-26T02:32:43+00:00",
  "total": 150,
  "no_data": 0,
- "count": 8,
+ "count": 7,
  "rows": [
   {
-   "Date": "25-12-2026",
+   "Date": "26-12-2026",
    "Ticker": "FORTIS.NS",
    "Stock": "FORTIS",
    "CMP": 907.6,
@@ -20,7 +20,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "25-12-2026",
+   "Date": "26-12-2026",
    "Ticker": "COROMANDEL.NS",
    "Stock": "COROMANDEL",
    "CMP": 2072.2,
@@ -34,7 +34,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "25-12-2026",
+   "Date": "26-12-2026",
    "Ticker": "BIOCON.NS",
    "Stock": "BIOCON",
    "CMP": 418.9,
@@ -48,7 +48,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "25-12-2026",
+   "Date": "26-12-2026",
    "Ticker": "HINDPETRO.NS",
    "Stock": "HINDPETRO",
    "CMP": 393.2,
@@ -62,7 +62,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "25-12-2026",
+   "Date": "26-12-2026",
    "Ticker": "INDUSINDBK.NS",
    "Stock": "INDUSINDBK",
    "CMP": 1015.2,
@@ -76,21 +76,21 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "25-12-2026",
+   "Date": "26-12-2026",
    "Ticker": "ENDURANCE.NS",
    "Stock": "ENDURANCE",
-   "CMP": 2910.6,
+   "CMP": 2856.7,
    "52W High": 3029.5,
    "52W High Date": "21-08-2026",
-   "30 DMA": 2673.61,
-   "50 DMA": 2554.72,
-   "200 DMA": 2593.96,
-   "200 DMA Dist %": 12.21,
+   "30 DMA": 2684.58,
+   "50 DMA": 2563.42,
+   "200 DMA": 2595.02,
+   "200 DMA Dist %": 10.08,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   },
   {
-   "Date": "25-12-2026",
+   "Date": "26-12-2026",
    "Ticker": "BHEL.NS",
    "Stock": "BHEL",
    "CMP": 451.6,
@@ -100,20 +100,6 @@
    "50 DMA": 427.71,
    "200 DMA": 390.23,
    "200 DMA Dist %": 15.73,
-   "CAR Status": "Positive",
-   "Action": "Positive Breakout"
-  },
-  {
-   "Date": "25-12-2026",
-   "Ticker": "LODHA.NS",
-   "Stock": "LODHA",
-   "CMP": 1248.0,
-   "52W High": 1311.74,
-   "52W High Date": "29-07-2026",
-   "30 DMA": 1227.24,
-   "50 DMA": 1159.77,
-   "200 DMA": 1049.39,
-   "200 DMA Dist %": 18.93,
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   }
