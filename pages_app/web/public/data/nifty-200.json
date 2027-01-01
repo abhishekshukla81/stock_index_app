@@ -173,5 +173,6 @@
    "CAR Status": "Positive",
    "Action": "Positive Breakout"
   }
- ]
+ ],
+ "stale": true
 }
