@@ -1,12 +1,12 @@
 {
  "index": "NASDAQ 100",
- "generated_at": "2027-01-01T03:02:13+00:00",
+ "generated_at": "2027-01-02T02:50:11+00:00",
  "total": 101,
  "no_data": 0,
  "count": 11,
  "rows": [
   {
-   "Date": "01-01-2027",
+   "Date": "02-01-2027",
    "Ticker": "MPWR",
    "Stock": "MPWR",
    "CMP": 1383.47,
@@ -20,7 +20,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "01-01-2027",
+   "Date": "02-01-2027",
    "Ticker": "NXPI",
    "Stock": "NXPI",
    "CMP": 261.78,
@@ -34,7 +34,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "01-01-2027",
+   "Date": "02-01-2027",
    "Ticker": "AVGO",
    "Stock": "AVGO",
    "CMP": 386.85,
@@ -48,7 +48,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "01-01-2027",
+   "Date": "02-01-2027",
    "Ticker": "AMZN",
    "Stock": "AMZN",
    "CMP": 270.02,
@@ -62,7 +62,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "01-01-2027",
+   "Date": "02-01-2027",
    "Ticker": "CPRT",
    "Stock": "CPRT",
    "CMP": 33.93,
@@ -76,7 +76,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "01-01-2027",
+   "Date": "02-01-2027",
    "Ticker": "CMCSA",
    "Stock": "CMCSA",
    "CMP": 27.28,
@@ -90,7 +90,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "01-01-2027",
+   "Date": "02-01-2027",
    "Ticker": "GM",
    "Stock": "GM",
    "CMP": 90.31,
@@ -104,7 +104,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "01-01-2027",
+   "Date": "02-01-2027",
    "Ticker": "META",
    "Stock": "META",
    "CMP": 703.13,
@@ -118,7 +118,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "01-01-2027",
+   "Date": "02-01-2027",
    "Ticker": "APP",
    "Stock": "APP",
    "CMP": 493.24,
@@ -132,7 +132,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "01-01-2027",
+   "Date": "02-01-2027",
    "Ticker": "CRWD",
    "Stock": "CRWD",
    "CMP": 269.57,
@@ -146,7 +146,7 @@
    "Action": "Positive Breakout"
   },
   {
-   "Date": "01-01-2027",
+   "Date": "02-01-2027",
    "Ticker": "MRNA",
    "Stock": "MRNA",
    "CMP": 255.01,
